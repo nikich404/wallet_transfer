@@ -57,3 +57,4 @@ internal/repository/postgres  PostgreSQL implementation of the Store port
 migrations                  goose SQL migrations (embedded in the binary)
 docs/DESIGN.md              design note
 ```
+
