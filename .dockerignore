@@ -1,0 +1,5 @@
+.git
+.env
+bin/
+GUIDE_RU.md
+PR_DESCRIPTION.md
